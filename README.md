@@ -40,7 +40,8 @@ Aqui você vai encontrar projetos que refletem minha experiência em desenvolvim
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-333333?style=flat&logo=postgresql)
 ![MySQL](https://img.shields.io/badge/-MySQL-333333?style=flat&logo=mysql)
 ![Postman](https://img.shields.io/badge/-Postman-333333?style=flat&logo=postman)
-
+![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
+![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=Docker)
 
 
 
