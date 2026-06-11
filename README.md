@@ -42,6 +42,7 @@ Aqui você vai encontrar projetos que refletem minha experiência em desenvolvim
 ![Postman](https://img.shields.io/badge/-Postman-333333?style=flat&logo=postman)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
 ![Docker](https://img.shields.io/badge/-Docker-333333?style=flat&logo=Docker)
+![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=Python)
 
 
 
